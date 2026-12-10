@@ -1,0 +1,38 @@
+{
+  "openapi": "3.0.0",
+  "info": {
+    "title": "Football Match API",
+    "description": "Сервис для учета футбольных матчей",
+    "version": "1.0.0"
+  },
+  "paths": {
+    "/matches/": {
+      "get": {
+        "summary": "Получить список всех матчей",
+        "responses": {
+          "200": {
+            "description": "Успешный ответ",
+            "content": {
+              "application/json": {
+                "schema": {
+                  "type": "array",
+                  "items": {
+                    "type": "object"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      "post": {
+        "summary": "Добавить новый матч",
+        "responses": {
+          "200": {
+            "description": "Матч добавлен"
+          }
+        }
+      }
+    }
+  }
+}
