@@ -40,4 +40,4 @@ jobs:
         with:
           context: .
           push: true
-          tags: ghcr.io/${{ github.repository_owner | downcase }}/lab6-football/football-api:latest
+          tags: ghcr.io/roman6633566/lab6-football/football-api:latest
